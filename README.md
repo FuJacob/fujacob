@@ -7,7 +7,6 @@ Currently:
 
 Next:
 - going back to school for winter!
-- going back to SF for summer!
 
 Previously:
 - interned @ Uber in Sunnyvale, CA
