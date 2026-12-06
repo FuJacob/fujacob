@@ -3,9 +3,11 @@ Hi there! Here, you can find my wacky, random side-projects I've been working on
 
 Currently:
 - studying CS @ University of Waterloo
+- interning @ Ramp in NYC, NY
 
 Next:
-- incoming intern @ Ramp in NYC, NY
+- going back to school for winter!
+- going back to SF for summer!
 
 Previously:
 - interned @ Uber in Sunnyvale, CA
